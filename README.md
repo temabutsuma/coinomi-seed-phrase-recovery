@@ -2,4 +2,4 @@
 
 Coinomi Seed Phrase Recovery is an offline toolkit for coinomi seed phrase checks, coinomi wallet recovery, and coinomi recovery phrase validation. It covers BIP39 format validation and batch scanning of local wallet backups and keys.
 
-The release focuses on predictable local operation: clear command-line controls, 
+The release focuses on predictable local operation: clear command-line controls, a small configuration surface, and 
