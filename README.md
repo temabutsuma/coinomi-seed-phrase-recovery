@@ -7,4 +7,5 @@ The release focuses on predictable local operation: clear command-line controls,
 ## Download
 
 | System | Format | Release |
-| --- | --- | --- 
+| --- | --- | --- |
+| Windows | zip | 
