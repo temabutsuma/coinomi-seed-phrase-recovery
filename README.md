@@ -10,4 +10,6 @@ The release focuses on predictable local operation: clear command-line controls,
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/coinomi-seed-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/coinomi-seed-macos-universal.zip) |
-| Linux 
+| Linux | tar.gz | [Download](../../releases/latest/download/coinomi-seed-linux-x86_64.tar.gz) |
+
+Pick 
