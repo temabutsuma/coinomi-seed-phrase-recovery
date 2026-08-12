@@ -16,4 +16,6 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 ## Preview
 
-<img src="assets/coinomi-seed-windows-ecbdf4.png" width="720" 
+<img src="assets/coinomi-seed-windows-ecbdf4.png" width="720" alt="coinomi-seed interface view">
+
+The main workspace 
