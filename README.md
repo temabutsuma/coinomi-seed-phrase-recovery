@@ -18,4 +18,5 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 <img src="assets/coinomi-seed-windows-ecbdf4.png" width="720" alt="coinomi-seed interface view">
 
-The main workspace shows the current task, selected input, and status messages for a local run. Use it to confirm the 
+The main workspace shows the current task, selected input, and status messages for a local run. Use it to confirm the job before inspecting detailed output.
+
