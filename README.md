@@ -23,4 +23,5 @@ The main workspace shows the current task, selected input, and status messages f
 ## Features
 
 - Check seed phrase backups against BIP39 format rules.
-- Run offline wallet recovery checks on 
+- Run offline wallet recovery checks on local inputs.
+- Validate each recovery 
