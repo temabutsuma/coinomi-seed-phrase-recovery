@@ -26,4 +26,4 @@ The main workspace shows the current task, selected input, and status messages f
 - Run offline wallet recovery checks on local inputs.
 - Validate each recovery phrase word against the wordlist.
 - Scan batches of local wallet backups and key files.
-- Plain 
+- Plain terminal output that works in local 
