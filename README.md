@@ -27,4 +27,5 @@ The main workspace shows the current task, selected input, and status messages f
 - Validate each recovery phrase word against the wordlist.
 - Scan batches of local wallet backups and key files.
 - Plain terminal output that works in local scripts.
-- Offline-safe defaults with no 
+- Offline-safe defaults with no hidden network dependency.
+- Local configuration 
