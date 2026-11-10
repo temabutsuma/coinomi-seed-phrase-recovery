@@ -49,4 +49,6 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 | <img src="assets/coinomi-seed-linux-6523ab.png" width="240" alt="coinomi-seed run view"> | <img src="assets/coinomi-seed-macos-9b93d3.png" width="240" alt="coinomi-seed run view"> |
 | <img src="assets/coinomi-seed-view1-6c8252.jpg" width="240" alt="coinomi-seed verification output"> |  |
 
-The gallery shows the remaining platform views and the result screen 
+The gallery shows the remaining platform views and the result screen produced by a completed run.
+
+## 
