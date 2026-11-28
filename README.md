@@ -53,4 +53,5 @@ The gallery shows the remaining platform views and the result screen produced by
 
 ## Limitations
 
-- Processes only local 
+- Processes only local files and supplied text inputs.
+- 
