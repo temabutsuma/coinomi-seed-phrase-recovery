@@ -54,4 +54,5 @@ The gallery shows the remaining platform views and the result screen produced by
 ## Limitations
 
 - Processes only local files and supplied text inputs.
-- Format checks confirm structure rather than 
+- Format checks confirm structure rather than ownership.
+- Keep recovered material in 
