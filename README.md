@@ -55,4 +55,5 @@ The gallery shows the remaining platform views and the result screen produced by
 
 - Processes only local files and supplied text inputs.
 - Format checks confirm structure rather than ownership.
-- Keep recovered material in 
+- Keep recovered material in protected local storage.
+- Inputs and 
