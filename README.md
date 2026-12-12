@@ -57,4 +57,5 @@ The gallery shows the remaining platform views and the result screen produced by
 - Format checks confirm structure rather than ownership.
 - Keep recovered material in protected local storage.
 - Inputs and outputs stay on the local machine.
-- Review generated files before 
+- Review generated files before sharing or archiving them.
+- Released 
